@@ -1,0 +1,21 @@
+[[redirects]]
+[[redirects]]
+  from = "/"
+  to = "/index.html"
+  status = 200
+  force = true
+[[redirects]]
+  from = "/app.js"
+  to = "/src/App.js"
+  status = 200
+  force = true
+[[redirects]]
+  from = "/index.css"
+  to = "/src/index.css"
+  status = 200
+  force = true
+[[redirects]]
+  from = "/index.html"
+  to = "/public/index.html"
+  status = 200
+  force = true
